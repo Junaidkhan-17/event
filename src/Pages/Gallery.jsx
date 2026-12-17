@@ -2,7 +2,7 @@
 import React from "react";
 
 import GalleryHero from "../components/Gallerysection/GalleryHero/GalleryHero";
-//import GalleryContent from "../components/Gallery/Gallery";
+import GalleryContent from "../components/Gallery/Gallery";
 import GalleryPortfolio from "../components/Gallerysection/GalleryPortfolio/GalleryPortfolio";
 
 import "./Gallery.css";
