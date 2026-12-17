@@ -34,22 +34,7 @@ const navigationLinks = [
     label: "Gallery",
     path: "/gallery",
   },
-  {
-    label: "Our Services",
-    path: "/services",
-  },
-  {
-    label: "Our Work",
-    path: "/gallery",
-  },
-  {
-    label: "Testimonials",
-    path: "/testimonials",
-  },
-  {
-    label: "Contact Us",
-    path: "/contact",
-  },
+
 ];
 
 // =========================================
