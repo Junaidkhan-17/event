@@ -1,0 +1,485 @@
+
+/* =========================================
+   TABLET AND LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .event-hero-container {
+    width: 94%;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 15px;
+  }
+
+  .hero-brand {
+    width: 135px;
+    margin-bottom: 28px;
+  }
+
+  .hero-heading-word {
+    font-size: clamp(52px, 5.5vw, 70px);
+  }
+
+  .hero-dream,
+  .hero-event {
+    font-size: clamp(58px, 6vw, 78px);
+  }
+
+  .hero-categories {
+    gap: 9px;
+  }
+
+  .hero-category-card {
+    width: 80px;
+    min-height: 88px;
+  }
+
+  .event-hero-visual {
+    height: 570px;
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .hero-btn {
+    padding: 0 20px;
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 991px) {
+  .event-hero {
+    min-height: auto;
+    padding: 55px 0 65px;
+  }
+
+  .event-hero-container {
+    grid-template-columns: 1fr;
+    width: min(760px, 90%);
+    gap: 45px;
+  }
+
+  .event-hero-content {
+    padding: 0;
+  }
+
+  .hero-brand {
+    width: 125px;
+    margin-bottom: 35px;
+  }
+
+  .hero-heading-word {
+    font-size: clamp(58px, 9vw, 82px);
+  }
+
+  .hero-dream,
+  .hero-event {
+    font-size: clamp(65px, 10vw, 95px);
+  }
+
+  .hero-description {
+    max-width: 600px;
+  }
+
+  .hero-categories {
+    gap: 12px;
+  }
+
+  .hero-category-card {
+    width: 90px;
+    min-height: 95px;
+  }
+
+  .event-hero-visual {
+    width: 100%;
+    max-width: 680px;
+    height: 540px;
+    margin: 0 auto;
+  }
+
+  .hero-image-main {
+    width: 74%;
+    height: 88%;
+  }
+
+  .hero-image-secondary {
+    width: 45%;
+    height: 42%;
+  }
+
+  .hero-image-tertiary {
+    width: 54%;
+    height: 38%;
+  }
+
+  .hero-statistics {
+    max-width: 560px;
+  }
+}
+
+/* =========================================
+   MOBILE LANDSCAPE / SMALL TABLET
+========================================= */
+
+@media (max-width: 767px) {
+  .event-hero {
+    padding: 35px 0 45px;
+    background-position: 58% center;
+  }
+
+  .event-hero-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(12, 6, 5, 0.96),
+        rgba(17, 7, 7, 0.87)
+      ),
+      linear-gradient(
+        0deg,
+        rgba(12, 6, 5, 0.65),
+        transparent
+      );
+  }
+
+  .event-hero-container {
+    width: 90%;
+    gap: 35px;
+  }
+
+  .hero-brand {
+    width: 110px;
+    margin-bottom: 28px;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    letter-spacing: 5px;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+
+  .hero-eyebrow-line {
+    width: 35px;
+  }
+
+  .hero-heading {
+    margin-bottom: 17px;
+  }
+
+  .hero-heading-line {
+    gap: 12px;
+  }
+
+  .hero-heading-word {
+    font-size: clamp(48px, 10vw, 67px);
+    letter-spacing: -2px;
+  }
+
+  .hero-dream-line {
+    gap: 8px;
+  }
+
+  .hero-dream,
+  .hero-event {
+    font-size: clamp(48px, 9.7vw, 70px);
+    letter-spacing: -2.5px;
+  }
+
+  .hero-heading-heart svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .hero-heading-heart {
+    margin-left: 5px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.7;
+    padding-left: 13px;
+    margin: 20px 0 23px;
+  }
+
+  .hero-categories {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 27px;
+  }
+
+  .hero-category-card {
+    width: 100%;
+    min-height: 88px;
+    border-radius: 13px;
+    padding: 10px 5px;
+    gap: 6px;
+  }
+
+  .hero-category-card svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .hero-category-card span {
+    font-size: 10px;
+  }
+
+  .hero-actions {
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+
+  .hero-btn {
+    min-height: 51px;
+    padding: 0 17px;
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .hero-btn svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .hero-statistics {
+    max-width: 100%;
+  }
+
+  .hero-stat-item {
+    padding: 0 9px;
+  }
+
+  .hero-stat-item strong {
+    font-size: 23px;
+  }
+
+  .hero-stat-item span {
+    font-size: 11px;
+  }
+
+  .event-hero-visual {
+    height: 430px;
+    max-width: 560px;
+  }
+
+  .hero-image-frame {
+    border-width: 3px;
+  }
+
+  .hero-image-main {
+    width: 76%;
+    height: 88%;
+    left: 2%;
+  }
+
+  .hero-image-secondary {
+    width: 48%;
+    height: 42%;
+    right: 0;
+  }
+
+  .hero-image-tertiary {
+    width: 55%;
+    height: 36%;
+    right: 0;
+  }
+
+  .hero-visual-accent {
+    width: 49px;
+    height: 49px;
+    right: 2%;
+  }
+
+  .hero-visual-accent svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hero-floating-sparkle {
+    right: 10%;
+    top: 45%;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .event-hero {
+    padding: 28px 0 38px;
+  }
+
+  .event-hero-container {
+    width: 91%;
+    gap: 30px;
+  }
+
+  .hero-brand {
+    width: 100px;
+    margin-bottom: 24px;
+  }
+
+  .hero-eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    gap: 9px;
+  }
+
+  .hero-eyebrow-line {
+    width: 27px;
+  }
+
+  .hero-heading-word {
+    font-size: clamp(43px, 10vw, 53px);
+    letter-spacing: -2px;
+  }
+
+  .hero-dream-line {
+    gap: 5px;
+  }
+
+  .hero-dream,
+  .hero-event {
+    font-size: clamp(43px, 9.8vw, 51px);
+    letter-spacing: -2px;
+  }
+
+  .hero-heading-heart {
+    margin-left: 2px;
+  }
+
+  .hero-heading-heart svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .hero-description {
+    font-size: 13px;
+    line-height: 1.65;
+    margin: 18px 0 20px;
+  }
+
+  .hero-categories {
+    gap: 8px;
+  }
+
+  .hero-category-card {
+    min-height: 80px;
+    padding: 8px 3px;
+  }
+
+  .hero-category-card svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .hero-category-card span {
+    font-size: 9px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 11px;
+  }
+
+  .hero-btn {
+    width: 100%;
+    min-height: 49px;
+    font-size: 13px;
+  }
+
+  .hero-stat-item {
+    padding: 0 5px;
+  }
+
+  .hero-stat-item strong {
+    font-size: 21px;
+  }
+
+  .hero-stat-item span {
+    font-size: 10px;
+  }
+
+  .event-hero-visual {
+    height: 340px;
+  }
+
+  .hero-image-main {
+    width: 78%;
+    height: 87%;
+  }
+
+  .hero-image-secondary {
+    width: 48%;
+    height: 40%;
+  }
+
+  .hero-image-tertiary {
+    width: 57%;
+    height: 36%;
+  }
+}
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .event-hero-container {
+    width: 93%;
+  }
+
+  .hero-heading-word {
+    font-size: 40px;
+  }
+
+  .hero-dream,
+  .hero-event {
+    font-size: 39px;
+    letter-spacing: -2px;
+  }
+
+  .hero-heading-line {
+    gap: 8px;
+  }
+
+  .hero-category-card {
+    min-height: 74px;
+  }
+
+  .hero-category-card span {
+    font-size: 8px;
+  }
+
+  .hero-stat-item strong {
+    font-size: 19px;
+  }
+
+  .hero-stat-item span {
+    font-size: 9px;
+  }
+
+  .event-hero-visual {
+    height: 290px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-image-frame img,
+  .hero-category-card,
+  .hero-btn,
+  .hero-btn-arrow {
+    transition: none;
+  }
+}

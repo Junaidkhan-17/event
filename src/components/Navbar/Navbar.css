@@ -1,0 +1,322 @@
+
+/* =========================================
+   AESTHETIC EVENT FLOATING NAVBAR
+========================================= */
+
+.aesthetic-navbar {
+  --nav-gold: #d8bd9a;
+  --nav-gold-light: #f5e7d2;
+  --nav-white: #fffaf4;
+  --nav-dark: #100e0c;
+
+  position: fixed;
+  top: 14px;
+
+  /* Correct horizontal centering */
+  left: 0;
+  right: 0;
+  margin-inline: auto;
+
+  z-index: 1000;
+
+  width: calc(100% - 36px);
+
+  max-width: 1800px;
+
+  border: 2px solid #d8bd9a;
+  border-radius: 90px;
+
+  background: rgba(12, 11, 10, 0.96);
+
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.35),
+    0 0 18px rgba(216, 189, 154, 0.12);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  /* Do not add translateX here */
+  will-change: transform, opacity;
+}
+
+.aesthetic-navbar-scrolled {
+  top: 9px;
+  height: 70px;
+  border-color: rgba(245, 222, 190, 0.95);
+
+  background: rgba(9, 8, 7, 0.97);
+
+  box-shadow:
+    0 9px 35px rgba(0, 0, 0, 0.38),
+    0 0 18px rgba(216, 189, 154, 0.12);
+}
+
+.aesthetic-navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: 70px;
+  padding: 10px 32px 10px 45px;
+}
+
+/* =========================================
+   LOGO
+========================================= */
+
+.aesthetic-navbar-logo {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  min-width: 220px;
+  max-width: 330px;
+  height: 75px;
+  text-decoration: none;
+}
+
+.aesthetic-navbar-logo-image {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  max-height: 56px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.aesthetic-navbar-brand-fallback {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  color: var(--nav-white);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  white-space: nowrap;
+}
+
+.aesthetic-navbar-brand-fallback small {
+  color: var(--nav-gold);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  letter-spacing: 5px;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.aesthetic-navbar-navigation {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(9px, 1.35vw, 25px);
+  min-width: 0;
+}
+
+.aesthetic-nav-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.aesthetic-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 46px;
+  padding: 0 14px;
+  border-radius: 50px;
+  color: rgba(255, 250, 244, 0.94);
+  font-family: "Barlow";
+  font-size: clamp(13px, 1vw, 16px);
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+  transition:
+    color 0.35s ease,
+    background 0.35s ease,
+    box-shadow 0.35s ease,
+    transform 0.35s ease;
+}
+
+.aesthetic-nav-link:hover {
+  color: var(--nav-gold-light);
+}
+
+.aesthetic-nav-link.aesthetic-nav-active {
+  padding-right: 23px;
+  padding-left: 23px;
+  background: #fffaf4;
+  color: #17130f;
+  box-shadow:
+    0 3px 12px rgba(255, 255, 255, 0.13),
+    0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.aesthetic-nav-link.aesthetic-nav-active:hover {
+  color: #17130f;
+  transform: translateY(-1px);
+}
+
+.aesthetic-nav-chevron {
+  flex-shrink: 0;
+  transition: transform 0.35s ease;
+}
+
+.aesthetic-nav-dropdown:hover .aesthetic-nav-chevron,
+.aesthetic-nav-dropdown:focus-within .aesthetic-nav-chevron {
+  transform: rotate(180deg);
+}
+
+/* =========================================
+   SERVICES DROPDOWN
+========================================= */
+
+.aesthetic-nav-dropdown-menu {
+  position: absolute;
+  top: calc(100% + 16px);
+  left: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 245px;
+  padding: 12px;
+  border: 1px solid rgba(216, 189, 154, 0.6);
+  border-radius: 15px;
+  background: rgba(13, 11, 9, 0.98);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.38);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 10px);
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease,
+    transform 0.3s ease;
+}
+
+.aesthetic-nav-dropdown:hover .aesthetic-nav-dropdown-menu,
+.aesthetic-nav-dropdown:focus-within .aesthetic-nav-dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.aesthetic-nav-dropdown-menu a {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px;
+  border-radius: 8px;
+  color: rgba(255, 250, 244, 0.85);
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  text-decoration: none;
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    padding 0.3s ease;
+}
+
+.aesthetic-nav-dropdown-menu a:hover {
+  padding-left: 17px;
+  background: rgba(216, 189, 154, 0.1);
+  color: var(--nav-gold-light);
+}
+
+.dropdown-link-dot {
+  width: 5px;
+  height: 5px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--nav-gold);
+  box-shadow: 0 0 8px rgba(216, 189, 154, 0.5);
+}
+
+/* =========================================
+   BOOKING CTA
+========================================= */
+
+.aesthetic-navbar-cta {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  min-height: 57px;
+  padding: 0 23px;
+  border: 1px solid rgba(255, 245, 230, 0.9);
+  border-radius: 60px;
+  background: linear-gradient(
+    135deg,
+    #fffaf3 0%,
+    #e9d8c3 100%
+  );
+  color: #19140f;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  box-shadow: 0 4px 15px rgba(255, 239, 217, 0.1);
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease;
+}
+
+.aesthetic-navbar-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 22px rgba(239, 215, 183, 0.25);
+  background: #fff;
+  color: #19140f;
+}
+
+.navbar-cta-calendar {
+  flex-shrink: 0;
+}
+
+.navbar-cta-arrow {
+  flex-shrink: 0;
+  transition: transform 0.35s ease;
+}
+
+.aesthetic-navbar-cta:hover .navbar-cta-arrow {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   MOBILE ELEMENTS — HIDDEN ON DESKTOP
+========================================= */
+
+.aesthetic-navbar-toggle,
+.aesthetic-mobile-backdrop,
+.aesthetic-mobile-panel {
+  display: none;
+}
+
+/* =========================================
+   FOCUS
+========================================= */
+
+.aesthetic-navbar a:focus-visible,
+.aesthetic-navbar button:focus-visible {
+  outline: 2px solid var(--nav-gold-light);
+  outline-offset: 4px;
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .aesthetic-navbar *,
+  .aesthetic-navbar *::before,
+  .aesthetic-navbar *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

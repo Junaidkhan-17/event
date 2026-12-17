@@ -1,0 +1,57 @@
+
+/* =========================================
+   AESTHETIC EVENT — GALLERY PAGE
+========================================= */
+
+.aesthetic-gallery-page {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background: #100b09;
+  overflow: clip;
+}
+
+/* GALLERY HERO */
+
+.aesthetic-gallery-page .gallery-hero {
+  width: 100%;
+  position: relative;
+  scroll-margin-top: 100px;
+}
+
+/* GALLERY CONTENT */
+
+.aesthetic-gallery-content {
+  position: relative;
+  width: 100%;
+  min-height: 400px;
+  scroll-margin-top: 100px;
+}
+
+/* Keep content in its original component styling */
+
+.aesthetic-gallery-content > * {
+  width: 100%;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+  .aesthetic-gallery-page .gallery-hero {
+    scroll-margin-top: 85px;
+  }
+
+  .aesthetic-gallery-content {
+    scroll-margin-top: 85px;
+  }
+}
+
+@media (max-width: 576px) {
+  .aesthetic-gallery-page .gallery-hero {
+    scroll-margin-top: 75px;
+  }
+
+  .aesthetic-gallery-content {
+    scroll-margin-top: 75px;
+  }
+}

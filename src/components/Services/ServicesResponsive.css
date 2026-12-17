@@ -1,0 +1,495 @@
+
+/* =========================================
+   SERVICES RESPONSIVE STYLES
+========================================= */
+
+/* =========================================
+   LAPTOP: 1200px
+========================================= */
+
+@media (max-width: 1200px) {
+  .event-services {
+    padding: 85px 0 65px;
+  }
+
+  .services-container {
+    width: 94%;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 20px;
+  }
+
+  .services-heading {
+    font-size: clamp(42px, 4.5vw, 57px);
+  }
+
+  .services-heading-script {
+    font-size: clamp(70px, 7vw, 95px);
+  }
+
+  .services-description {
+    font-size: 15px;
+  }
+
+  .services-grid {
+    column-gap: 10px;
+  }
+
+  .services-carousel-stage {
+    height: 550px;
+  }
+
+  .services-media-card {
+    border-radius: 35px;
+  }
+}
+
+/* =========================================
+   TABLET LANDSCAPE: 992px
+========================================= */
+
+@media (max-width: 991px) {
+  .event-services {
+    padding: 85px 0 75px;
+  }
+
+  .services-container {
+    grid-template-columns: 1fr;
+    gap: 65px;
+    width: min(720px, 90%);
+  }
+
+  .services-content {
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .services-heading {
+    font-size: clamp(48px, 7vw, 68px);
+  }
+
+  .services-heading-script {
+    font-size: clamp(78px, 10vw, 110px);
+  }
+
+  .services-description {
+    max-width: 600px;
+    font-size: 16px;
+  }
+
+  .services-grid {
+    max-width: 540px;
+    gap: 22px;
+  }
+
+  .services-showcase {
+    width: 100%;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .services-carousel-stage {
+    height: 620px;
+  }
+
+  .services-media-card {
+    width: 54%;
+    margin-left: -27%;
+  }
+
+  .services-flower-top {
+    width: 200px;
+    height: 200px;
+  }
+
+  .services-flower-bottom {
+    width: 240px;
+    height: 240px;
+  }
+}
+
+/* =========================================
+   TABLET PORTRAIT: 768px
+========================================= */
+
+@media (max-width: 767px) {
+  .event-services {
+    padding: 75px 0 65px;
+  }
+
+  .services-container {
+    width: 90%;
+    gap: 50px;
+  }
+
+  .services-eyebrow {
+    font-size: 12px;
+    letter-spacing: 5px;
+    gap: 10px;
+  }
+
+  .services-heading {
+    font-size: clamp(40px, 7.3vw, 55px);
+    line-height: 1.12;
+    letter-spacing: -1.5px;
+  }
+
+  .services-heading-script {
+    font-size: clamp(68px, 11vw, 88px);
+  }
+
+  .services-description {
+    margin: 22px 0 27px;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .services-grid {
+    max-width: 500px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 12px;
+    row-gap: 22px;
+  }
+
+  .services-grid-item {
+    font-size: 13px;
+  }
+
+  .services-icon-box {
+    width: 62px;
+    height: 62px;
+    border-radius: 16px;
+  }
+
+  .services-icon-box svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .services-explore-btn {
+    min-height: 50px;
+    padding: 0 23px;
+    font-size: 14px;
+  }
+
+  .services-carousel-stage {
+    height: clamp(390px, 75vw, 540px);
+  }
+
+  .services-media-card {
+    width: 64%;
+    margin-left: -32%;
+    border-radius: 30px;
+  }
+
+  .services-media-active {
+    border-radius: 30px;
+  }
+
+  .services-media-side {
+    border-radius: 25px;
+  }
+
+  .services-carousel-controls {
+    gap: 35px;
+    margin-top: 20px;
+  }
+
+  .services-carousel-arrow {
+    width: 46px;
+    height: 46px;
+  }
+
+  .services-carousel-dots {
+    gap: 10px;
+  }
+
+  .services-carousel-dot {
+    width: 11px;
+    height: 11px;
+    min-width: 11px;
+  }
+
+  .services-flower-top {
+    width: 150px;
+    height: 150px;
+    right: -35px;
+  }
+
+  .services-flower-bottom {
+    width: 180px;
+    height: 180px;
+    left: -55px;
+  }
+}
+
+/* =========================================
+   MOBILE: 576px
+========================================= */
+
+@media (max-width: 575px) {
+  .event-services {
+    padding: 65px 0 55px;
+  }
+
+  .services-container {
+    width: 89%;
+    gap: 42px;
+  }
+
+  .services-content {
+    width: 100%;
+  }
+
+  .services-eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 17px;
+  }
+
+  .services-eyebrow-line {
+    width: 23px;
+  }
+
+  .services-heading {
+    font-size: clamp(34px, 8.5vw, 45px);
+    line-height: 1.16;
+    letter-spacing: -1.2px;
+  }
+
+  .services-heading-script {
+    font-size: clamp(62px, 14vw, 79px);
+    margin-top: 7px;
+    text-underline-offset: 6px;
+  }
+
+  .services-description {
+    max-width: 100%;
+    margin: 19px 0 25px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  /* Premium 3-column service layout */
+
+  .services-grid {
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 7px;
+    row-gap: 21px;
+    margin-bottom: 30px;
+  }
+
+  .services-grid-item {
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .services-icon-box {
+    width: 54px;
+    height: 54px;
+    margin-bottom: 8px;
+    border-radius: 15px;
+    border-width: 1px;
+  }
+
+  .services-icon-box svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .services-explore-btn {
+    min-height: 49px;
+    padding: 0 20px;
+    gap: 12px;
+    font-size: 13px;
+  }
+
+  /* Mobile layered showcase */
+
+  .services-showcase {
+    width: 100%;
+  }
+
+  .services-carousel-stage {
+    width: 100%;
+    height: clamp(340px, 92vw, 430px);
+  }
+
+  .services-media-card {
+    top: 7%;
+    width: 70%;
+    height: 86%;
+    margin-left: -35%;
+    border-radius: 25px;
+    border-width: 1.5px;
+  }
+
+  .services-media-active {
+    border-radius: 25px;
+    border-width: 2px;
+  }
+
+  .services-media-side {
+    border-radius: 20px;
+  }
+
+  .services-media-caption {
+    font-size: 11px;
+    padding: 25px 10px 12px;
+  }
+
+  /* Controls */
+
+  .services-carousel-controls {
+    gap: clamp(16px, 5vw, 30px);
+    margin-top: 20px;
+  }
+
+  .services-carousel-arrow {
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+    min-height: 43px;
+  }
+
+  .services-carousel-arrow svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .services-carousel-dots {
+    gap: 8px;
+  }
+
+  .services-carousel-dot {
+    width: 10px;
+    height: 10px;
+    min-width: 10px;
+    min-height: 10px;
+  }
+
+  /* Decorations */
+
+  .services-flower-top {
+    width: 110px;
+    height: 110px;
+    top: -15px;
+    right: -30px;
+    opacity: 0.7;
+  }
+
+  .services-flower-bottom {
+    width: 135px;
+    height: 135px;
+    bottom: -35px;
+    left: -35px;
+    opacity: 0.8;
+  }
+
+  .services-showcase-orbit {
+    width: 90%;
+    height: 85%;
+    left: 5%;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE: 375px
+========================================= */
+
+@media (max-width: 374px) {
+  .event-services {
+    padding: 55px 0 45px;
+  }
+
+  .services-container {
+    width: 91%;
+    gap: 35px;
+  }
+
+  .services-heading {
+    font-size: 33px;
+  }
+
+  .services-heading-script {
+    font-size: 59px;
+  }
+
+  .services-description {
+    font-size: 13px;
+  }
+
+  .services-grid {
+    column-gap: 4px;
+    row-gap: 18px;
+  }
+
+  .services-grid-item {
+    font-size: 10px;
+  }
+
+  .services-icon-box {
+    width: 49px;
+    height: 49px;
+  }
+
+  .services-icon-box svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .services-carousel-stage {
+    height: 330px;
+  }
+
+  .services-media-card {
+    border-radius: 20px;
+  }
+
+  .services-carousel-controls {
+    gap: 13px;
+  }
+
+  .services-carousel-arrow {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+  }
+
+  .services-carousel-dots {
+    gap: 6px;
+  }
+
+  .services-carousel-dot {
+    width: 9px;
+    height: 9px;
+    min-width: 9px;
+    min-height: 9px;
+  }
+}
+
+/* =========================================
+   TOUCH DEVICES
+========================================= */
+
+@media (hover: none) and (pointer: coarse) {
+  .services-grid-item:hover .services-icon-box {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .services-grid-item:active .services-icon-box {
+    transform: scale(0.95);
+    border-color: #e9c993;
+  }
+
+  .services-explore-btn:active {
+    transform: scale(0.97);
+  }
+
+  .services-carousel-arrow:active {
+    background: #ffffff;
+    color: #111111;
+  }
+}

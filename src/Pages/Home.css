@@ -1,0 +1,18 @@
+.aesthetic-home-page {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow: clip;
+}
+
+.aesthetic-home-page section {
+  width: 100%;
+  position: relative;
+  scroll-margin-top: 100px;
+}
+
+@media (max-width: 768px) {
+  .aesthetic-home-page section {
+    scroll-margin-top: 80px;
+  }
+}

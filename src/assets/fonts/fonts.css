@@ -1,0 +1,412 @@
+
+/* =========================================
+   MONTSERRAT FONT FAMILY
+   Font Format: TTF
+   Font Weights: 100 - 900
+   Normal + Italic
+========================================= */
+
+
+/* =========================================
+   100 - THIN
+========================================= */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   200 - EXTRA LIGHT
+========================================= */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   300 - LIGHT
+========================================= */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   400 - REGULAR
+========================================= */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   500 - MEDIUM
+========================================= */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   600 - SEMIBOLD
+========================================= */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   700 - BOLD
+========================================= */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   800 - EXTRA BOLD
+========================================= */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   900 - BLACK
+========================================= */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("./montserrat/Montserrat-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+
+
+
+
+
+/* =========================================
+   BARLOW FONT FAMILY
+   Font Format: TTF
+   Font Weights: 100 - 900
+   Normal + Italic
+========================================= */
+
+
+/* =========================================
+   100 - THIN
+========================================= */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-Thin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-ThinItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   200 - EXTRA LIGHT
+========================================= */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-ExtraLightItalic.ttf") format("truetype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   300 - LIGHT
+========================================= */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   400 - REGULAR
+========================================= */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   500 - MEDIUM
+========================================= */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   600 - SEMIBOLD
+========================================= */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   700 - BOLD
+========================================= */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   800 - EXTRA BOLD
+========================================= */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-ExtraBoldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+/* =========================================
+   900 - BLACK
+========================================= */
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Barlow";
+  src: url("./barlow/Barlow-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
+}
+
+
+
+/* =========================================
+   CUSTOM FONT - SAMANTHA
+========================================= */
+
+@font-face {
+  font-family: "Samantha";
+  src: url("./samantha/samantha.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

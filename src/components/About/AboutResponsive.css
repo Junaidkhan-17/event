@@ -1,0 +1,665 @@
+
+/* =========================================
+   AESTHETIC ABOUT - RESPONSIVE DESIGN
+========================================= */
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .about-main-container {
+    width: 92%;
+    gap: 55px;
+    grid-template-columns: 0.95fr 1.05fr;
+  }
+
+  .about-image-section {
+    height: 590px;
+  }
+
+  .about-heading-area h2 {
+    font-size: 60px;
+  }
+
+  .about-heading-area h3 {
+    font-size: clamp(48px, 5.5vw, 68px);
+  }
+
+  .about-description-text {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .about-section-label span {
+    width: 65px;
+  }
+
+  .experience-badge {
+    width: 155px;
+    height: 155px;
+    right: -7%;
+  }
+
+  .experience-number {
+    font-size: 51px;
+  }
+
+  .experience-label {
+    font-size: 12px;
+  }
+
+  .about-feature-item {
+    padding: 8px 5px;
+  }
+
+  .about-feature-item p {
+    font-size: 11px;
+  }
+
+  .about-flower-top {
+    width: 185px;
+  }
+
+  .about-flower-bottom {
+    width: 220px;
+  }
+}
+
+/* =========================================
+   TABLET LANDSCAPE
+========================================= */
+
+@media (max-width: 991px) {
+  .aesthetic-about {
+    padding: 85px 0 75px;
+  }
+
+  .about-main-container {
+    width: 86%;
+    grid-template-columns: 1fr;
+    gap: 65px;
+  }
+
+  .about-image-section {
+    width: min(100%, 520px);
+    height: 560px;
+  }
+
+  .about-main-image-frame {
+    width: 90%;
+    height: 94%;
+  }
+
+  .experience-badge {
+    width: 160px;
+    height: 160px;
+
+    /* Independent tablet position */
+    top: auto;
+    right: -3%;
+    bottom: 4%;
+    transform: none;
+  }
+
+  .about-right-content {
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  .about-heading-area h2 {
+    font-size: clamp(55px, 8vw, 70px);
+  }
+
+  .about-heading-area h3 {
+    font-size: clamp(58px, 9vw, 78px);
+  }
+
+  .about-description-text {
+    text-align: center;
+    font-size: 15px;
+  }
+
+  .about-feature-item {
+    min-height: 115px;
+  }
+
+  .about-feature-item p {
+    font-size: 13px;
+  }
+
+  .about-stat-item strong {
+    font-size: 38px;
+  }
+
+  .about-flower-top {
+    width: 175px;
+  }
+
+  .about-flower-bottom {
+    width: 195px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+  .aesthetic-about {
+    padding: 75px 0 65px;
+  }
+
+  .about-main-container {
+    width: 90%;
+    gap: 50px;
+  }
+
+  /* IMAGE SECTION */
+
+  .about-image-section {
+    width: 100%;
+    max-width: 440px;
+    height: clamp(390px, 105vw, 480px);
+  }
+
+  .about-image-arc {
+    top: -12px;
+    left: -10px;
+    width: 95%;
+    height: 95%;
+  }
+
+  .about-main-image-frame {
+    width: 91%;
+    height: 93%;
+    border-radius: 45% 8px 0 0;
+  }
+
+  .about-main-image {
+    object-position: center;
+  }
+
+  .about-image-overlay-text {
+    left: 18px;
+    bottom: 25px;
+    max-width: 85%;
+  }
+
+  .about-image-overlay-text span {
+    font-size: 8px;
+    letter-spacing: 2.5px;
+  }
+
+  .about-image-overlay-text strong {
+    font-size: 19px;
+  }
+
+  .about-image-star {
+    top: -15px;
+    right: 10%;
+  }
+
+  .about-image-star svg {
+    width: 22px;
+  }
+
+  /* EXPERIENCE BADGE - MOBILE POSITION */
+
+  .experience-badge {
+    width: 135px;
+    height: 135px;
+
+    /* Change these values to relocate the circle */
+    top: auto;
+    right: -2px;
+    bottom: 1%;
+
+    transform: none;
+  }
+
+  .experience-number {
+    font-size: 43px;
+  }
+
+  .experience-label {
+    font-size: 11px;
+  }
+
+  .experience-badge-stars {
+    gap: 6px;
+  }
+
+  .experience-badge-wreath {
+    font-size: 34px;
+  }
+
+  .experience-wreath-left {
+    left: 6px;
+  }
+
+  .experience-wreath-right {
+    right: 6px;
+  }
+
+  .experience-badge-bottom {
+    margin-top: 5px;
+  }
+
+  /* FLOWERS */
+
+  .about-flower-top {
+    width: 120px;
+    top: -5px;
+    right: -15px;
+    opacity: 0.55;
+  }
+
+  .about-flower-bottom {
+    width: 145px;
+    left: -30px;
+    bottom: -15px;
+    opacity: 0.6;
+  }
+
+  /* RIGHT CONTENT */
+
+  .about-right-content {
+    width: 100%;
+  }
+
+  .about-section-label {
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  .about-section-label span {
+    width: 42px;
+  }
+
+  .about-section-label p {
+    font-size: 10px;
+    letter-spacing: 4px;
+  }
+
+  .about-heading-area h2 {
+    font-size: clamp(43px, 10vw, 60px);
+    letter-spacing: -1px;
+  }
+
+  .about-heading-area h3 {
+    font-size: clamp(40px, 10.5vw, 64px);
+    line-height: 1.3;
+    white-space: normal;
+  }
+
+  .about-city-label {
+    gap: 15px;
+  }
+
+  .about-city-label span {
+    width: 55px;
+  }
+
+  .about-city-label p {
+    font-size: 12px;
+    letter-spacing: 6px;
+  }
+
+  /* DESCRIPTION */
+
+  .about-description-text {
+    margin: 25px 0 28px;
+    font-size: 13px;
+    line-height: 1.85;
+    text-align: center;
+  }
+
+  /* FEATURE GRID */
+
+  .about-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-bottom: 25px;
+  }
+
+  .about-feature-item {
+    min-height: 115px;
+    padding: 15px 8px;
+    border-right: 1px solid rgba(255, 255, 255, 0.28);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.28);
+  }
+
+  .about-feature-item:nth-child(2n) {
+    border-right: none;
+  }
+
+  .about-feature-item:nth-last-child(-n + 2) {
+    border-bottom: none;
+  }
+
+  .about-feature-icon svg {
+    width: 31px;
+    height: 31px;
+  }
+
+  .about-feature-item p {
+    max-width: 125px;
+    font-size: 12px;
+  }
+
+  /* STATISTICS */
+
+  .about-statistics {
+    padding: 20px 0;
+    margin-bottom: 27px;
+  }
+
+  .about-stat-item {
+    padding: 0 6px;
+  }
+
+  .about-stat-item strong {
+    font-size: clamp(25px, 6vw, 34px);
+  }
+
+  .about-stat-item span {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  /* CTA */
+
+  .about-know-more-btn {
+    min-width: 245px;
+    min-height: 54px;
+    gap: 15px;
+    padding: 0 22px;
+    font-size: 13px;
+  }
+
+  .about-cta-arrow {
+    width: 19px;
+  }
+
+  .about-bottom-wave {
+    width: 140%;
+    right: -20%;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .aesthetic-about {
+    padding: 65px 0 55px;
+  }
+
+  .about-main-container {
+    width: 91%;
+    gap: 40px;
+  }
+
+  .about-image-section {
+    height: clamp(340px, 100vw, 410px);
+  }
+
+  .about-image-arc {
+    top: -9px;
+    left: -7px;
+  }
+
+  .about-main-image-frame {
+    width: 92%;
+    height: 92%;
+  }
+
+  .about-image-overlay-text {
+    left: 13px;
+    bottom: 20px;
+  }
+
+  .about-image-overlay-text strong {
+    font-size: 16px;
+  }
+
+  /* Experience circle positioning */
+
+  .experience-badge {
+    width: 115px;
+    height: 115px;
+
+    top: auto;
+    right: 0;
+    bottom: 0;
+  }
+
+  .experience-number {
+    font-size: 37px;
+  }
+
+  .experience-label {
+    font-size: 9px;
+  }
+
+  .experience-badge-wreath {
+    font-size: 29px;
+  }
+
+  .experience-badge-stars svg {
+    width: 8px;
+    height: 8px;
+  }
+
+  .experience-badge-bottom {
+    margin-top: 3px;
+  }
+
+  .experience-badge-bottom svg {
+    width: 8px;
+    height: 8px;
+  }
+
+  .about-flower-top {
+    width: 100px;
+    right: -12px;
+  }
+
+  .about-flower-bottom {
+    width: 120px;
+    left: -25px;
+  }
+
+  .about-heading-area h2 {
+    font-size: 44px;
+  }
+
+  .about-heading-area h3 {
+    font-size: clamp(37px, 10vw, 49px);
+  }
+
+  .about-description-text {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .about-feature-item {
+    min-height: 105px;
+    padding: 12px 5px;
+  }
+
+  .about-feature-icon svg {
+    width: 27px;
+    height: 27px;
+  }
+
+  .about-feature-item p {
+    font-size: 11px;
+  }
+
+  .about-stat-item strong {
+    font-size: 27px;
+  }
+
+  .about-stat-item span {
+    font-size: 9px;
+  }
+
+  .about-know-more-btn {
+    min-width: 230px;
+    min-height: 50px;
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .about-main-container {
+    width: 92%;
+  }
+
+  .about-image-section {
+    height: 325px;
+  }
+
+  .experience-badge {
+    width: 105px;
+    height: 105px;
+    right: 0;
+    bottom: 0;
+  }
+
+  .experience-number {
+    font-size: 33px;
+  }
+
+  .experience-label {
+    font-size: 8px;
+  }
+
+  .about-heading-area h2 {
+    font-size: 39px;
+  }
+
+  .about-heading-area h3 {
+    font-size: 36px;
+  }
+
+  .about-section-label span {
+    width: 30px;
+  }
+
+  .about-description-text {
+    font-size: 11px;
+  }
+
+  .about-feature-item p {
+    font-size: 10px;
+  }
+
+  .about-stat-item strong {
+    font-size: 24px;
+  }
+
+  .about-stat-item span {
+    font-size: 8px;
+  }
+}
+
+/* =========================================
+   TOUCH DEVICE OPTIMIZATION
+========================================= */
+
+@media (hover: none) {
+  .about-main-image-frame:hover .about-main-image {
+    transform: none;
+  }
+
+  .about-feature-item:hover {
+    background: transparent;
+  }
+
+  .about-feature-item:hover .about-feature-icon {
+    transform: none;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .about-main-image,
+  .about-feature-item,
+  .about-feature-icon,
+  .about-know-more-btn,
+  .about-cta-arrow {
+    transition-duration: 0.01ms;
+  }
+}
+
+
+
+/* TABLET */
+
+@media (max-width: 991px) {
+  .about-small-image-top {
+    width: 46%;
+    height: 39%;
+    right: 0;
+    top: 6%;
+  }
+
+  .about-small-image-bottom {
+    width: 49%;
+    height: 34%;
+    right: 0;
+    bottom: 7%;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+  .about-small-image {
+    border-width: 3px;
+    border-radius: 12px;
+  }
+
+  .about-small-image-top {
+    width: 43%;
+    height: 36%;
+    top: 7%;
+    right: -1%;
+  }
+
+  .about-small-image-bottom {
+    width: 47%;
+    height: 32%;
+    right: -1%;
+    bottom: 8%;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .about-small-image-top {
+    width: 43%;
+    height: 33%;
+    top: 8%;
+    right: -1%;
+  }
+
+  .about-small-image-bottom {
+    width: 46%;
+    height: 29%;
+    right: -1%;
+    bottom: 9%;
+  }
+}
+

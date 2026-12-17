@@ -1,0 +1,591 @@
+
+/* =========================================
+   GALLERY PORTFOLIO SECTION
+========================================= */
+
+.gallery-portfolio-section {
+  --portfolio-dark: #11100e;
+  --portfolio-cream: #faf8f3;
+  --portfolio-gold: #c5a16d;
+  --portfolio-muted: #77736d;
+
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 100px 5% 95px;
+  overflow: hidden;
+  background: var(--portfolio-cream);
+  color: var(--portfolio-dark);
+}
+
+.portfolio-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    radial-gradient(
+      circle at 5% 10%,
+      rgba(197, 161, 109, 0.08),
+      transparent 25%
+    ),
+    radial-gradient(
+      circle at 95% 90%,
+      rgba(197, 161, 109, 0.1),
+      transparent 25%
+    ),
+    #faf8f3;
+}
+
+/* =========================================
+   DECORATIVE IMAGES
+========================================= */
+
+.portfolio-decoration {
+  position: absolute;
+  z-index: -1;
+  width: clamp(130px, 16vw, 280px);
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.portfolio-decoration-left {
+  top: 0;
+  left: 0;
+}
+
+.portfolio-decoration-right {
+  right: 0;
+  bottom: 0;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.portfolio-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.portfolio-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.portfolio-eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 8px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 7px;
+}
+
+.portfolio-eyebrow span:first-child,
+.portfolio-eyebrow span:last-child {
+  width: 65px;
+  height: 1px;
+  background: var(--portfolio-dark);
+}
+
+.portfolio-heading {
+  margin: 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(65px, 7vw, 105px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -3px;
+}
+
+.portfolio-heading em {
+  color: var(--portfolio-gold);
+  font-weight: 400;
+}
+
+.portfolio-description {
+  max-width: 850px;
+  margin: 12px 0 0;
+  color: #55514b;
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(16px, 1.3vw, 21px);
+  line-height: 1.7;
+}
+
+/* =========================================
+   CATEGORY FILTERS
+========================================= */
+
+.portfolio-filters {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin: 30px 0 37px;
+}
+
+.portfolio-filter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 49px;
+  padding: 0 23px;
+  border: 1px solid rgba(17, 16, 14, 0.45);
+  border-radius: 50px;
+  background: transparent;
+  color: var(--portfolio-dark);
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    color 0.35s ease,
+    background 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.portfolio-filter:hover {
+  transform: translateY(-3px);
+  border-color: var(--portfolio-dark);
+  background: rgba(17, 16, 14, 0.06);
+}
+
+.portfolio-filter-active,
+.portfolio-filter-active:hover {
+  border-color: var(--portfolio-dark);
+  background: var(--portfolio-dark);
+  color: white;
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================================
+   RESULT INFORMATION
+========================================= */
+
+.portfolio-result-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 17px;
+  color: var(--portfolio-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+}
+
+.portfolio-result-info > span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.portfolio-result-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(17, 16, 14, 0.16);
+}
+
+/* =========================================
+   GALLERY GRID
+========================================= */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-flow: dense;
+  gap: 15px;
+  align-items: stretch;
+}
+
+/* Cards use a four-column editorial grid.
+   Featured cards can span two columns. */
+
+.portfolio-card {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 23px;
+  background: #1b1814;
+  box-shadow: 0 12px 32px rgba(24, 19, 13, 0.12);
+  transform: translateZ(0);
+}
+
+.portfolio-card-featured {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.portfolio-card-horizontal {
+  grid-column: span 2;
+}
+
+.portfolio-card-vertical {
+  grid-column: span 1;
+}
+
+.portfolio-card-media {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 250px;
+  overflow: hidden;
+  background: #211c16;
+}
+
+.portfolio-card-featured .portfolio-card-media {
+  min-height: 510px;
+}
+
+.portfolio-card-vertical .portfolio-card-media {
+  min-height: 350px;
+}
+
+.portfolio-card-horizontal .portfolio-card-media {
+  min-height: 250px;
+}
+
+.portfolio-card-media > img,
+.portfolio-card-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: inherit;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.portfolio-card-video {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: #100e0b;
+}
+
+.portfolio-card:hover .portfolio-card-media > img {
+  transform: scale(1.075);
+}
+
+/* =========================================
+   CARD OVERLAY
+========================================= */
+
+.portfolio-card-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.03) 30%,
+    rgba(0, 0, 0, 0.17) 53%,
+    rgba(0, 0, 0, 0.88) 100%
+  );
+  transition: opacity 0.4s ease;
+}
+
+.portfolio-card:hover .portfolio-card-overlay {
+  opacity: 0.9;
+}
+
+/* =========================================
+   FEATURED BADGE
+========================================= */
+
+.portfolio-featured-badge {
+  position: absolute;
+  z-index: 4;
+  top: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 30px;
+  background: var(--portfolio-cream);
+  color: var(--portfolio-dark);
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.portfolio-video-badge {
+  position: absolute;
+  z-index: 3;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 13px;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 30px;
+  background: rgba(0, 0, 0, 0.45);
+  color: white;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+  backdrop-filter: blur(8px);
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.portfolio-card-content {
+  position: absolute;
+  z-index: 3;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 22px 24px;
+  color: white;
+  pointer-events: none;
+}
+
+.portfolio-card-text {
+  min-width: 0;
+}
+
+.portfolio-card-category {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--portfolio-gold);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.portfolio-card-text h3 {
+  margin: 0;
+  color: #fff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(19px, 1.6vw, 27px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.portfolio-card-text p {
+  margin: 5px 0 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+}
+
+.portfolio-card-underline {
+  display: block;
+  width: 43px;
+  height: 2px;
+  margin-top: 12px;
+  background: var(--portfolio-gold);
+  transition: width 0.4s ease;
+}
+
+.portfolio-card:hover .portfolio-card-underline {
+  width: 85px;
+}
+
+.portfolio-card-arrow {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  pointer-events: auto;
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    border-color 0.35s ease,
+    transform 0.35s ease;
+}
+
+.portfolio-card-arrow:hover {
+  transform: rotate(45deg);
+  border-color: var(--portfolio-gold);
+  background: var(--portfolio-gold);
+  color: var(--portfolio-dark);
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.portfolio-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+  padding: 40px 20px;
+  border: 1px dashed rgba(17, 16, 14, 0.25);
+  border-radius: 20px;
+  text-align: center;
+  color: var(--portfolio-dark);
+}
+
+.portfolio-empty-state > svg {
+  color: var(--portfolio-gold);
+}
+
+.portfolio-empty-state h3 {
+  margin: 17px 0 5px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 27px;
+}
+
+.portfolio-empty-state p {
+  color: var(--portfolio-muted);
+  font-family: "DM Sans", sans-serif;
+}
+
+.portfolio-empty-state button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--portfolio-dark);
+  color: white;
+  cursor: pointer;
+}
+
+/* =========================================
+   BOTTOM STATISTICS BAR
+========================================= */
+
+.portfolio-stats-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 34px;
+  padding: 24px 30px;
+  border-radius: 45px;
+  background: #151412;
+  color: white;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.14);
+}
+
+.portfolio-stats-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  flex: 1;
+}
+
+.portfolio-stat-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  min-width: 0;
+  padding: 4px 22px;
+  border-right: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.portfolio-stat-item:last-child {
+  border-right: none;
+}
+
+.portfolio-stat-icon {
+  flex-shrink: 0;
+  color: #fff;
+}
+
+.portfolio-stat-content {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.portfolio-stat-content strong {
+  color: white;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(25px, 2.1vw, 35px);
+  font-weight: 500;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.portfolio-stat-content span {
+  margin-top: 5px;
+  color: rgba(255, 255, 255, 0.76);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.portfolio-full-gallery-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  flex-shrink: 0;
+  min-height: 54px;
+  padding: 0 25px;
+  border-radius: 40px;
+  background: var(--portfolio-cream);
+  color: var(--portfolio-dark);
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.portfolio-full-gallery-button:hover {
+  transform: translateY(-3px);
+  background: var(--portfolio-gold);
+  box-shadow: 0 8px 20px rgba(197, 161, 109, 0.25);
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.portfolio-filter:focus-visible,
+.portfolio-card-arrow:focus-visible,
+.portfolio-full-gallery-button:focus-visible {
+  outline: 3px solid var(--portfolio-gold);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-portfolio-section *,
+  .gallery-portfolio-section *::before,
+  .gallery-portfolio-section *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

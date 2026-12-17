@@ -1,0 +1,36 @@
+
+.moving-outline-text {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+}
+
+.moving-outline-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.moving-outline-svg-text {
+  fill: none;
+  stroke: url(#movingBorderGradient);
+  stroke-width: 1.5px;
+  paint-order: stroke;
+  stroke-linejoin: round;
+}
+
+.moving-outline-content {
+  position: relative;
+  color: transparent;
+  -webkit-text-stroke: 0.6px rgba(255,255,255,0.6);
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .moving-outline-svg animateTransform {
+    display: none;
+  }
+}

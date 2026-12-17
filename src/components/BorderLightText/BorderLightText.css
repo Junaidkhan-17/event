@@ -1,0 +1,114 @@
+
+/* =========================================
+   BORDER LIGHT TEXT EFFECT
+========================================= */
+
+.border-light-text {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  isolation: isolate;
+  overflow: visible;
+}
+
+/* SVG text container */
+
+.border-light-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* Typography */
+
+.border-light-svg text {
+  font-family: inherit;
+  font-size: 82px;
+  font-weight: 400;
+  font-style: inherit;
+  letter-spacing: inherit;
+}
+
+/* =========================================
+   BASE TEXT OUTLINE
+========================================= */
+
+.border-light-base {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.8);
+  stroke-width: var(--border-light-width);
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+/* =========================================
+   MOVING LIGHT RAY
+========================================= */
+
+.border-light-ray {
+  fill: none;
+  stroke: var(--border-light-color);
+  stroke-width: calc(var(--border-light-width) * 1.8);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+
+  stroke-dasharray: 22 180;
+  stroke-dashoffset: 0;
+
+  animation: borderRayTravel
+    var(--border-light-speed)
+    linear infinite;
+
+  pointer-events: none;
+}
+
+/* =========================================
+   SOFT GLOW
+========================================= */
+
+.border-light-ray-glow {
+  stroke-width: calc(var(--border-light-width) * 5);
+  opacity: 0.8;
+}
+
+/* =========================================
+   LIGHT TRAVEL ANIMATION
+========================================= */
+
+@keyframes borderRayTravel {
+  from {
+    stroke-dashoffset: 0;
+  }
+
+  to {
+    stroke-dashoffset: -202;
+  }
+}
+
+/* =========================================
+   ACCESSIBLE TEXT
+========================================= */
+
+.border-light-accessible {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .border-light-ray {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
+}

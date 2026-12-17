@@ -1,0 +1,478 @@
+
+/* =========================================
+   LAPTOP — 1200px
+========================================= */
+
+@media (max-width: 1200px) {
+  .gallery-portfolio-section {
+    padding: 85px 4% 80px;
+  }
+
+  .portfolio-grid {
+    gap: 12px;
+  }
+
+  .portfolio-card-featured .portfolio-card-media {
+    min-height: 440px;
+  }
+
+  .portfolio-card-vertical .portfolio-card-media {
+    min-height: 300px;
+  }
+
+  .portfolio-stats-bar {
+    gap: 15px;
+    padding: 21px;
+  }
+
+  .portfolio-stat-item {
+    gap: 11px;
+    padding: 4px 12px;
+  }
+
+  .portfolio-stat-icon {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+/* =========================================
+   TABLET LANDSCAPE — 992px
+========================================= */
+
+@media (max-width: 991px) {
+  .gallery-portfolio-section {
+    padding: 75px 4% 70px;
+  }
+
+  .portfolio-heading {
+    font-size: clamp(58px, 8vw, 82px);
+  }
+
+  .portfolio-filters {
+    gap: 10px;
+  }
+
+  .portfolio-filter {
+    min-height: 45px;
+    padding: 0 17px;
+    font-size: 13px;
+  }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  .portfolio-card-featured {
+    grid-column: span 2;
+    grid-row: span 1;
+  }
+
+  .portfolio-card-featured .portfolio-card-media {
+    min-height: 400px;
+  }
+
+  .portfolio-card-vertical .portfolio-card-media {
+    min-height: 330px;
+  }
+
+  .portfolio-card-horizontal .portfolio-card-media {
+    min-height: 245px;
+  }
+
+  .portfolio-stats-bar {
+    flex-direction: column;
+    align-items: stretch;
+    border-radius: 30px;
+  }
+
+  .portfolio-stats-list {
+    width: 100%;
+  }
+
+  .portfolio-stat-item {
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .portfolio-full-gallery-button {
+    align-self: center;
+    min-width: 230px;
+  }
+}
+
+/* =========================================
+   TABLET — 768px
+========================================= */
+
+@media (max-width: 767px) {
+  .gallery-portfolio-section {
+    padding: 65px 25px 60px;
+  }
+
+  .portfolio-decoration {
+    width: 155px;
+    opacity: 0.8;
+  }
+
+  .portfolio-decoration-left {
+    top: 0;
+    left: -35px;
+  }
+
+  .portfolio-decoration-right {
+    right: -35px;
+    bottom: 0;
+  }
+
+  .portfolio-header {
+    margin-bottom: 25px;
+  }
+
+  .portfolio-eyebrow {
+    gap: 13px;
+    font-size: 11px;
+    letter-spacing: 5px;
+  }
+
+  .portfolio-eyebrow span:first-child,
+  .portfolio-eyebrow span:last-child {
+    width: 40px;
+  }
+
+  .portfolio-heading {
+    font-size: clamp(54px, 10vw, 75px);
+    letter-spacing: -2px;
+  }
+
+  .portfolio-description {
+    max-width: 570px;
+    font-size: 15px;
+  }
+
+  .portfolio-filters {
+    justify-content: center;
+    gap: 9px;
+    margin: 25px 0 30px;
+  }
+
+  .portfolio-filter {
+    min-height: 43px;
+    padding: 0 14px;
+    gap: 7px;
+    font-size: 12px;
+  }
+
+  .portfolio-filter svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .portfolio-card-featured .portfolio-card-media {
+    min-height: 350px;
+  }
+
+  .portfolio-card-vertical .portfolio-card-media {
+    min-height: 300px;
+  }
+
+  .portfolio-card-content {
+    padding: 18px;
+  }
+
+  .portfolio-card-arrow {
+    width: 42px;
+    height: 42px;
+  }
+
+  .portfolio-card-text h3 {
+    font-size: 21px;
+  }
+
+  .portfolio-stats-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 15px;
+  }
+
+  .portfolio-stat-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .portfolio-stat-item {
+    justify-content: flex-start;
+    padding: 10px 16px;
+  }
+}
+
+/* =========================================
+   MOBILE — 576px
+========================================= */
+
+@media (max-width: 575px) {
+  .gallery-portfolio-section {
+    padding: 60px 17px 50px;
+  }
+
+  .portfolio-decoration {
+    width: 115px;
+    opacity: 0.7;
+  }
+
+  .portfolio-decoration-left {
+    top: -10px;
+    left: -35px;
+  }
+
+  .portfolio-decoration-right {
+    right: -30px;
+    bottom: -5px;
+  }
+
+  .portfolio-eyebrow {
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 10px;
+    letter-spacing: 4px;
+  }
+
+  .portfolio-eyebrow span:first-child,
+  .portfolio-eyebrow span:last-child {
+    width: 30px;
+  }
+
+  .portfolio-heading {
+    font-size: clamp(49px, 13vw, 67px);
+    letter-spacing: -2px;
+  }
+
+  .portfolio-description {
+    max-width: 370px;
+    margin-top: 9px;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  /* Scrollable filter row */
+  .portfolio-filters {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    margin: 25px -17px 27px;
+    padding: 4px 17px 12px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .portfolio-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .portfolio-filter {
+    flex: 0 0 auto;
+    min-height: 42px;
+    padding: 0 15px;
+    font-size: 12px;
+  }
+
+  .portfolio-result-info {
+    margin-bottom: 13px;
+    font-size: 12px;
+  }
+
+  /* Editorial mobile gallery */
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .portfolio-card {
+    border-radius: 15px;
+  }
+
+  .portfolio-card-featured {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .portfolio-card-featured .portfolio-card-media {
+    min-height: 310px;
+  }
+
+  .portfolio-card-vertical .portfolio-card-media {
+    min-height: 245px;
+  }
+
+  .portfolio-card-horizontal {
+    grid-column: span 2;
+  }
+
+  .portfolio-card-horizontal .portfolio-card-media {
+    min-height: 205px;
+  }
+
+  .portfolio-card-content {
+    gap: 8px;
+    padding: 13px;
+  }
+
+  .portfolio-card-text h3 {
+    font-size: clamp(15px, 4vw, 19px);
+    line-height: 1.2;
+  }
+
+  .portfolio-card-category {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .portfolio-card-text p {
+    font-size: 10px;
+  }
+
+  .portfolio-card-arrow {
+    width: 36px;
+    height: 36px;
+  }
+
+  .portfolio-card-arrow svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .portfolio-featured-badge {
+    top: 11px;
+    left: 11px;
+    gap: 5px;
+    padding: 7px 10px;
+    font-size: 10px;
+  }
+
+  .portfolio-featured-badge svg {
+    width: 12px;
+    height: 12px;
+  }
+
+  .portfolio-video-badge {
+    top: 10px;
+    right: 10px;
+    padding: 6px 9px;
+    font-size: 9px;
+  }
+
+  /* Statistics */
+  .portfolio-stats-bar {
+    gap: 18px;
+    margin-top: 25px;
+    padding: 21px 13px;
+    border-radius: 23px;
+  }
+
+  .portfolio-stats-list {
+    row-gap: 13px;
+  }
+
+  .portfolio-stat-item {
+    gap: 9px;
+    padding: 8px 7px;
+  }
+
+  .portfolio-stat-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .portfolio-stat-content strong {
+    font-size: 24px;
+  }
+
+  .portfolio-stat-content span {
+    font-size: 10px;
+    white-space: normal;
+    line-height: 1.3;
+  }
+
+  .portfolio-full-gallery-button {
+    width: 100%;
+    min-height: 49px;
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE — 375px
+========================================= */
+
+@media (max-width: 374px) {
+  .gallery-portfolio-section {
+    padding-right: 13px;
+    padding-left: 13px;
+  }
+
+  .portfolio-heading {
+    font-size: 46px;
+  }
+
+  .portfolio-filter {
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .portfolio-card-featured .portfolio-card-media {
+    min-height: 260px;
+  }
+
+  .portfolio-card-vertical .portfolio-card-media {
+    min-height: 210px;
+  }
+
+  .portfolio-card-horizontal .portfolio-card-media {
+    min-height: 180px;
+  }
+
+  .portfolio-card-content {
+    padding: 10px;
+  }
+
+  .portfolio-card-text h3 {
+    font-size: 14px;
+  }
+
+  .portfolio-card-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .portfolio-stat-item {
+    gap: 7px;
+  }
+
+  .portfolio-stat-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .portfolio-stat-content strong {
+    font-size: 21px;
+  }
+
+  .portfolio-stat-content span {
+    font-size: 9px;
+  }
+}
+
+/* =========================================
+   TOUCH DEVICES
+========================================= */
+
+@media (hover: none) {
+  .portfolio-card:active {
+    transform: scale(0.99);
+  }
+
+  .portfolio-filter:active,
+  .portfolio-full-gallery-button:active {
+    transform: scale(0.97);
+  }
+}

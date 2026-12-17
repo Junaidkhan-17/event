@@ -1,0 +1,141 @@
+
+/* =========================================
+   AESTHETIC EVENT - APP STYLES
+========================================= */
+
+:root {
+  font-family: "DM Sans", sans-serif;
+
+  color-scheme: dark;
+
+  --event-black: #100807;
+  --event-burgundy: #32151c;
+  --event-gold: #e9b66e;
+  --event-light-gold: #ffdc9c;
+  --event-white: #ffffff;
+}
+
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+html {
+  width: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+
+  background-color: var(--event-black);
+  color: var(--event-white);
+
+  font-family: "DM Sans", sans-serif;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================================
+   ROOT ELEMENTS
+========================================= */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+}
+
+.aesthetic-event-app {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow-x: clip;
+  background-color: var(--event-black);
+}
+
+.aesthetic-event-main {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* =========================================
+   DEFAULT ELEMENTS
+========================================= */
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  text-decoration: none;
+}
+
+img,
+video,
+svg {
+  max-width: 100%;
+}
+
+img {
+  display: block;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+:focus-visible {
+  outline: 2px solid var(--event-gold);
+  outline-offset: 4px;
+}
+
+::selection {
+  color: var(--event-black);
+  background-color: var(--event-gold);
+}
+
+/* =========================================
+   RESPONSIVE APPLICATION STYLES
+========================================= */
+
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 12px;
+  }
+
+  .aesthetic-event-main {
+    min-height: 100vh;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
